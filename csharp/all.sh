@@ -14,7 +14,7 @@ echo copy index html from interactive
 $basePath/WriteInteractiveInDirectoryPathWithYaml/copy-index-html-from-interactive-dist.sh
 
 echo build
-(cd $basePath && dotnet build)
+(cd $basePath && dotnet build DevSnicket.Eunice.fsproj)
 
 echo build tests
 (cd $basePath && dotnet build Tests)
