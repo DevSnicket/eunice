@@ -4,6 +4,7 @@ bin/
 /dotnet-fsharplint*
 /dotnet-install.sh
 /eunice.html
+/msbuild.log
 obj/
 /reportgenerator*
 /Tests/TestResults

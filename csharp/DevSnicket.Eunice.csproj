@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>eunice</AssemblyName>
+		<LangVersion>15.0</LangVersion>
+		<Nullable>enable</Nullable>
+		<OutputType>Exe</OutputType>
+		<PackageDescription>Improve cohesion and modularity through hierarchical structure and unidirectional (non-circular) dependencies. Eunice analyses code and shows if dependencies are unidirectional or circular across the hierarchical structure.</PackageDescription>
+		<PackageIcon>icon.png</PackageIcon>
+		<PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
+		<PackageProjectUrl>https://devsnicket.com/eunice</PackageProjectUrl>
+		<PackageTags>analyze;analyzer;architecture;dependency;dependencies;csharp;euince;stack;structure;uince;unice</PackageTags>
+		<PackageType>DotNetCliTool</PackageType>
+		<PackAsTool>true</PackAsTool>
+		<TargetFrameworks></TargetFrameworks>
+		<TargetFramework>net11.0</TargetFramework>
+		<Version>1.27.0</Version>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Build.Locator" Version="1.11.2" />
+		<PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
+		<PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0" />
+		<PackageReference ExcludeAssets="runtime" Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" PrivateAssets="all" Version="5.13.0" />
+		<PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+		<PackageReference ExcludeAssets="runtime" Include="NuGet.ProjectModel" PrivateAssets="all" Version="8.0.1" />
+	</ItemGroup>
+	<ItemGroup>
+		<EmbeddedResource Include="WriteInteractiveInDirectoryPathWithYaml/index.html" />
+	</ItemGroup>
+	<ItemGroup>
+    <Compile Remove="Tests/**/*.*" />
+    <Compile Remove="**/Tests.cs" />
+    <Compile Remove="**/Tests/.cs" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="license.txt" Pack="true" PackagePath=""/>
+		<None Include="package/$(PackageIcon)" Pack="true" PackagePath="" />
+	</ItemGroup>
+</Project>
